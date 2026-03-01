@@ -1,0 +1,76 @@
+html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      color:white;
+      font-size: x-large;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+#red {
+    background-color:red;
+    grid-area: r;
+}
+
+#orange{
+    background-color: orange;
+    grid-area: o;
+}
+
+#yellow {
+    background-color: yellow;
+    grid-area: y;
+}
+
+#green {
+    background-color: green;
+    grid-area: g;
+}
+
+#blue {
+    background-color: blue;
+    grid-area: b;
+    height: 95%;
+    width: 95%;
+}
+
+#indigo {
+    background-color:magenta;
+    grid-area: i;
+}
+
+#violet {
+    background-color: violet;
+    grid-area: v;
+}
+
+#black {
+    background-color:black;
+    grid-area: bl;
+}
+
+.block {
+    border: 2px solid black;
+    height: 100%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+
+}
+
+.container {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-rows: 0.7fr 1.5fr 0.8fr 1fr;
+      grid-template-areas:
+        "r r o y"
+        "g g g b"
+        "i i v v"
+        "bl bl bl bl";
+        gap: 10px;
+
+
+      /* You will need to add more to this .container as well */
+}
